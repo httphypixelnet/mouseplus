@@ -1,7 +1,6 @@
 ## 🌟 Credits! 🌟
 
-This extension owes its existence to the accelerometer extension.
-Special thanks to the brilliant minds behind it:
+before i made this two people had the same idea as me, so i had to inclued them in the credits
 * [unsignedarduino](https://github.com/UnsignedArduino)
 * [Brohann3214](https://github.com/Brohann3214)
  
